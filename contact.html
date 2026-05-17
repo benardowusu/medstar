@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us — Medstar UK</title>
+<meta name="description" content="Get in touch with Medstar UK. Our friendly team is here to guide you to the right care and support. Contact us at 020 8882 5222 or visit us at 200 Green Lanes, London.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#34B8DD;--primary-light:#5CC9E8;--secondary:#0A7A9F;--dark:#0A1E2E;--light:#F5FBFE;--cream:#EBF7FD;--text:#0D1F2D;--text-light:#4A6A7D;--white:#FFFFFF;--radius-card:16px;--radius-panel:24px;--radius-pill:999px;--shadow-soft:0 4px 6px rgba(0,0,0,0.04),0 20px 40px rgba(0,0,0,0.06);--shadow-hover:0 8px 16px rgba(0,0,0,0.08),0 32px 64px rgba(0,0,0,0.10);--transition:0.3s cubic-bezier(0.4,0,0.2,1);--max-w:1280px;--nav-h:80px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px;overflow-x:hidden;-webkit-text-size-adjust:100%}
+body{font-family:'DM Sans',sans-serif;background:var(--light);color:var(--text);line-height:1.6;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Playfair Display',serif;line-height:1.2;color:var(--text)}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;font-family:'DM Sans',sans-serif;border:none;background:none}
+img,svg{max-width:100%;height:auto}
+input,select,textarea{font-size:1rem!important}
+.container{max-width:var(--max-w);margin:0 auto;padding:0 24px}
+.section-pad{padding:clamp(72px,9vw,120px) 0}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;height:var(--nav-h);display:flex;align-items:center;background:rgba(245,251,254,0.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(52,184,221,0.15);box-shadow:0 2px 20px rgba(0,0,0,0.06)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;width:100%;max-width:var(--max-w);margin:0 auto;padding:0 24px}
+.nav-logo{display:flex;align-items:center;gap:10px}
+.nav-logo-img{height:56px;width:auto;object-fit:contain}
+.nav-logo-fallback{display:none;align-items:center;gap:10px}
+.nav-logo-text{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;color:var(--secondary);letter-spacing:-.01em}
+.nav-logo-icon{width:30px;height:30px;background:var(--secondary);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.nav-links{display:flex;align-items:center;gap:4px;list-style:none}
+.nav-link{padding:8px 14px;border-radius:var(--radius-pill);font-size:.9rem;font-weight:500;color:var(--text);transition:color var(--transition),background var(--transition);position:relative}
+.nav-link::after{content:'';position:absolute;bottom:4px;left:50%;right:50%;height:2px;background:var(--primary);border-radius:2px;transition:left .3s,right .3s}
+.nav-link:hover::after,.nav-link.active::after{left:14px;right:14px}
+.nav-link:hover,.nav-link.active{color:var(--secondary)}
+.nav-has-dropdown{position:relative}.nav-has-dropdown::after{content:'';position:absolute;top:100%;left:-10px;right:-10px;height:14px}
+.nav-dropdown-trigger{display:flex;align-items:center;gap:5px}
+.dropdown-chevron{transition:transform .25s ease;flex-shrink:0}
+.nav-has-dropdown:hover .dropdown-chevron{transform:rotate(180deg)}
+.nav-dropdown{position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%) translateY(-8px);background:#fff;border-radius:16px;padding:8px;min-width:240px;box-shadow:0 8px 40px rgba(0,0,0,0.14),0 2px 8px rgba(0,0,0,0.06);opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s ease;z-index:200;border:1px solid rgba(52,184,221,0.14)}
+.nav-has-dropdown:hover .nav-dropdown{opacity:1;pointer-events:all;transform:translateX(-50%) translateY(0)}
+.nav-dropdown-inner a{display:flex;align-items:center;gap:10px;padding:11px 14px;border-radius:10px;font-family:'DM Sans',sans-serif;font-size:.88rem;font-weight:500;color:#0D1F2D;transition:background .18s,color .18s,padding-left .2s;white-space:nowrap}
+.nav-dropdown-inner a:hover{background:rgba(52,184,221,0.1);color:#0A7A9F;padding-left:18px}
+.nav-dropdown-inner a svg{flex-shrink:0;color:#34B8DD}
+.nav-dropdown-divider{height:1px;background:rgba(52,184,221,0.12);margin:5px 6px}
+.nav-actions{display:flex;align-items:center;gap:12px}
+.btn-call{display:flex;align-items:center;gap:8px;background:var(--secondary);color:#fff;padding:10px 20px;border-radius:var(--radius-pill);font-size:.88rem;font-weight:600;transition:transform var(--transition),box-shadow var(--transition);white-space:nowrap}
+.btn-call:hover{transform:scale(1.04);box-shadow:0 6px 20px rgba(10,122,159,.45)}
+.hamburger{display:none;flex-direction:column;gap:5px;width:28px;cursor:pointer;padding:4px}
+.hamburger span{display:block;height:2px;background:var(--text);border-radius:2px;transition:transform var(--transition),opacity var(--transition)}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{position:fixed;inset:0;background:var(--dark);z-index:99;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;opacity:0;pointer-events:none;transition:opacity .3s ease}
+.mobile-menu.open{opacity:1;pointer-events:all}
+.mobile-menu a{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,5vw,2.8rem);color:#fff;font-weight:600;opacity:0;transform:translateY(20px);transition:color var(--transition)}
+.mobile-menu.open a{animation:mobileNavIn .4s ease forwards}
+.mobile-menu.open a:nth-child(1){animation-delay:.05s}
+.mobile-menu.open a:nth-child(2){animation-delay:.12s}
+.mobile-menu.open a:nth-child(3){animation-delay:.19s}
+.mobile-menu.open a:nth-child(4){animation-delay:.26s}
+.mobile-menu.open a:nth-child(5){animation-delay:.33s}
+@keyframes mobileNavIn{to{opacity:1;transform:translateY(0)}}
+.mobile-menu a:hover{color:var(--primary)}
+.mobile-sub-group{display:flex;flex-direction:column;align-items:center;gap:8px;width:100%}
+.mobile-sub-label{font-family:'DM Sans',sans-serif;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.3);font-weight:600}
+.mobile-sub-link{font-family:'DM Sans',sans-serif;font-size:clamp(.95rem,2.8vw,1.2rem);color:rgba(255,255,255,.6)!important;font-weight:400;opacity:0;transform:translateY(16px);transition:color var(--transition)}
+.mobile-menu.open .mobile-sub-link{animation:mobileNavIn .4s ease forwards}
+.mobile-menu.open .mobile-sub-link:nth-child(2){animation-delay:.26s}
+.mobile-menu.open .mobile-sub-link:nth-child(3){animation-delay:.31s}
+.mobile-menu.open .mobile-sub-link:nth-child(4){animation-delay:.36s}
+.mobile-menu.open .mobile-sub-link:nth-child(5){animation-delay:.41s}
+.mobile-sub-link:hover{color:#34B8DD!important}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-left{opacity:0;transform:translateX(-40px);transition:opacity .8s ease,transform .8s ease}
+.reveal-left.visible{opacity:1;transform:translateX(0)}
+.reveal-right{opacity:0;transform:translateX(40px);transition:opacity .8s ease,transform .8s ease}
+.reveal-right.visible{opacity:1;transform:translateX(0)}
+
+/* LABELS */
+.section-label{display:inline-block;font-size:.75rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--secondary);margin-bottom:12px;padding:4px 14px;background:rgba(52,184,221,.1);border-radius:var(--radius-pill)}
+
+/* PAGE HERO */
+.page-hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#0A1E2E 0%,#0e4d6b 40%,#34B8DD 100%);padding:calc(var(--nav-h) + 72px) 0 80px;text-align:center}
+.page-hero::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+.page-hero-label{display:inline-block;font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:16px;padding:4px 14px;background:rgba(255,255,255,.12);border-radius:999px}
+.page-hero h1{font-size:clamp(2.4rem,5vw,3.8rem);font-weight:700;color:#fff;margin-bottom:20px;line-height:1.1}
+.page-hero p{font-size:1.1rem;color:rgba(255,255,255,.8);max-width:540px;margin:0 auto;line-height:1.75}
+
+/* QUICK CONTACT CARDS */
+.quick-contact{background:var(--dark);padding:0 0 0}
+.quick-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:0}
+.quick-card{background:rgba(255,255,255,0.05);padding:36px 32px;text-align:center;border-right:1px solid rgba(255,255,255,.07);transition:background .3s}
+.quick-card:last-child{border-right:none}
+.quick-card:hover{background:rgba(52,184,221,0.1)}
+.quick-card-icon{width:52px;height:52px;background:rgba(52,184,221,0.15);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;color:var(--primary)}
+.quick-card-label{font-size:.75rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:8px}
+.quick-card-value{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:600;color:#fff}
+.quick-card-value a{color:#fff;transition:color .25s}
+.quick-card-value a:hover{color:var(--primary)}
+
+/* CONTACT SECTION */
+.contact-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:72px;align-items:start}
+.contact-info-head{font-family:'Playfair Display',serif;font-size:clamp(2rem,3.5vw,2.8rem);font-weight:700;color:var(--text);margin-bottom:16px}
+.contact-sub{font-size:1.05rem;color:var(--text-light);line-height:1.75;margin-bottom:40px}
+.contact-detail{display:flex;align-items:flex-start;gap:16px;margin-bottom:28px}
+.contact-detail-icon{width:44px;height:44px;background:rgba(52,184,221,0.1);border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--secondary)}
+.contact-detail-text strong{display:block;font-size:.88rem;font-weight:700;color:var(--text);margin-bottom:4px;letter-spacing:.04em;text-transform:uppercase}
+.contact-detail-text span{font-size:.95rem;color:var(--text-light);line-height:1.55}
+
+/* FORM */
+.contact-form{background:var(--white);border-radius:var(--radius-panel);padding:40px;box-shadow:var(--shadow-soft);border:1px solid rgba(52,184,221,0.1)}
+.form-group{position:relative;margin-bottom:20px}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:20px 18px 8px;border:1.5px solid rgba(52,184,221,0.2);border-radius:12px;font-family:'DM Sans',sans-serif;font-size:1rem!important;color:var(--text);background:transparent;outline:none;transition:border-color .25s,box-shadow .25s;-webkit-appearance:none}
+.form-group textarea{padding-top:20px;resize:vertical;min-height:120px}
+.form-group label{position:absolute;left:18px;top:50%;transform:translateY(-50%);font-size:.95rem;color:var(--text-light);pointer-events:none;transition:top .2s,font-size .2s,color .2s;background:transparent}
+.form-group textarea~label{top:20px;transform:none}
+.form-group input:focus~label,.form-group input:not(:placeholder-shown)~label,.form-group textarea:focus~label,.form-group textarea:not(:placeholder-shown)~label{top:8px;font-size:.72rem;color:var(--secondary);letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+.form-group select{padding:14px 18px;color:var(--text-light)}
+.form-group select.has-value{color:var(--text)}
+.form-group select~label{top:50%;transform:translateY(-50%);pointer-events:none}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(52,184,221,.12)}
+.form-group.valid input,.form-group.valid textarea{border-color:#27ae60}
+.form-group.invalid input,.form-group.invalid select,.form-group.invalid textarea{border-color:#e74c3c}
+.form-valid{position:absolute;right:14px;top:50%;transform:translateY(-50%);color:#27ae60;opacity:0;transition:opacity .25s}
+.form-group.valid .form-valid{opacity:1}
+.form-group textarea~.form-valid{top:20px;transform:none}
+.btn-submit{width:100%;padding:16px 24px;background:var(--secondary);color:#fff;border-radius:999px;font-family:'DM Sans',sans-serif;font-weight:700;font-size:1rem;cursor:pointer;border:none;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.btn-submit:hover:not(:disabled){transform:scale(1.02);box-shadow:0 8px 24px rgba(10,122,159,.4)}
+.btn-submit.loading .btn-text{opacity:0}
+.btn-submit.loading .spinner{opacity:1}
+.spinner{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:20px;height:20px;border:2.5px solid rgba(255,255,255,.3);border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite;opacity:0}
+@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+
+/* MAP */
+.map-placeholder{margin-top:24px;background:var(--cream);border-radius:var(--radius-card);padding:28px;display:flex;align-items:center;gap:12px;font-size:.88rem;color:var(--text-light);border:1px solid rgba(52,184,221,.12)}
+.map-placeholder svg{color:var(--secondary);flex-shrink:0}
+
+/* FAQ */
+.faq{background:var(--cream)}
+.faq-list{display:flex;flex-direction:column;gap:12px;margin-top:48px}
+.faq-item{background:var(--white);border-radius:var(--radius-card);box-shadow:var(--shadow-soft);overflow:hidden}
+.faq-q{width:100%;text-align:left;padding:20px 24px;font-family:'DM Sans',sans-serif;font-size:.95rem;font-weight:600;color:var(--text);display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;transition:color .25s}
+.faq-q:hover{color:var(--secondary)}
+.faq-q svg{flex-shrink:0;transition:transform .3s}
+.faq-q[aria-expanded="true"] svg{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a-inner{padding:0 24px 20px;font-size:.92rem;color:var(--text-light);line-height:1.75}
+
+/* FOOTER */
+.footer{background:var(--dark);color:rgba(255,255,255,.7);padding:72px 0 0}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:48px;margin-bottom:56px}
+.footer-logo{display:flex;align-items:center;gap:10px;margin-bottom:20px}
+.footer-logo-img{height:50px;width:auto;object-fit:contain;filter:brightness(0) invert(1)}
+.footer-logo-icon{width:28px;height:28px;background:var(--primary);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.footer-logo-text{font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:700;color:#fff}
+.footer-tagline{font-size:.88rem;line-height:1.75;color:rgba(255,255,255,.5);max-width:300px}
+.footer-grid>div>h4{font-family:'DM Sans',sans-serif;font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-bottom:18px}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:10px}
+.footer-links a{font-size:.9rem;color:rgba(255,255,255,.6);transition:color var(--transition),padding-left .2s}
+.footer-links a:hover{color:#fff;padding-left:4px}
+.footer-contact-item{display:flex;align-items:flex-start;gap:10px;margin-bottom:14px;font-size:.88rem;color:rgba(255,255,255,.6)}
+.footer-contact-item svg{flex-shrink:0;margin-top:2px;color:var(--primary)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding:24px 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.footer-copy{font-size:.82rem;color:rgba(255,255,255,.35)}
+.footer-legal{display:flex;gap:20px}
+.footer-legal a{font-size:.82rem;color:rgba(255,255,255,.35);transition:color .3s}
+.footer-legal a:hover{color:rgba(255,255,255,.7)}
+.back-top{position:fixed;bottom:28px;right:28px;width:44px;height:44px;border-radius:50%;background:var(--primary);color:#fff;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:90;box-shadow:0 4px 16px rgba(52,184,221,.4)}
+.back-top.visible{opacity:1;pointer-events:all}
+.back-top:hover{transform:translateY(-3px)}
+
+/* RESPONSIVE */
+@media(max-width:1024px){.contact-grid{grid-template-columns:1fr;gap:48px}.footer-grid{grid-template-columns:1fr 1fr;gap:32px}}
+@media(max-width:768px){.nav-links,.nav-actions .btn-call{display:none}.hamburger{display:flex}.quick-cards{grid-template-columns:1fr}.quick-card{border-right:none;border-bottom:1px solid rgba(255,255,255,.07)}.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.contact-form{padding:24px}.footer-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Medstar home">
+        <img src="logo.png" alt="Medstar" class="nav-logo-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <span class="nav-logo-fallback" aria-hidden="true">
+          <span class="nav-logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span>
+          <span class="nav-logo-text">Medstar</span>
+        </span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-has-dropdown">
+          <a href="services.html" class="nav-link nav-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
+            Services
+            <svg class="dropdown-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <div class="nav-dropdown" role="menu">
+            <div class="nav-dropdown-inner">
+              <a href="supported-living.html" role="menuitem"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Supported Living</a>
+              <a href="residential-services.html" role="menuitem"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>Residential Services</a>
+              <div class="nav-dropdown-divider"></div>
+              <a href="outreach-day-services.html" role="menuitem"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Outreach &amp; Day Services</a>
+              <a href="respite-care.html" role="menuitem"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>Respite Care</a>
+            </div>
+          </div>
+        </li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li><a href="join.html" class="nav-link">Join Us</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact Us</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="tel:02088825222" class="btn-call"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.59 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.82a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>020 8882 5222</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
+    <a href="index.html" class="mobile-link">Home</a>
+    <a href="services.html" class="mobile-link">Services</a>
+    <div class="mobile-sub-group">
+      <span class="mobile-sub-label">Our Services</span>
+      <a href="supported-living.html" class="mobile-sub-link">Supported Living</a>
+      <a href="residential-services.html" class="mobile-sub-link">Residential Services</a>
+      <a href="outreach-day-services.html" class="mobile-sub-link">Outreach &amp; Day Services</a>
+      <a href="respite-care.html" class="mobile-sub-link">Respite Care</a>
+    </div>
+    <a href="about.html" class="mobile-link">About Us</a>
+    <a href="join.html" class="mobile-link">Join Us</a>
+    <a href="contact.html" class="mobile-link">Contact Us</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="page-hero">
+  <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1600&q=75" alt="" aria-hidden="true" loading="eager" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.13;mix-blend-mode:overlay;pointer-events:none;z-index:0;display:block;">
+  <div class="container">
+    <span class="page-hero-label">Get In Touch</span>
+    <h1>Contact Us</h1>
+    <p>Our friendly team is here to help guide you to the right care. We respond to all enquiries within 24 hours.</p>
+  </div>
+</section>
+
+<!-- QUICK CONTACT -->
+<div class="quick-contact">
+  <div class="container" style="padding:0">
+    <div class="quick-cards">
+      <div class="quick-card">
+        <div class="quick-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.59 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.82a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+        <div class="quick-card-label">Call Us</div>
+        <div class="quick-card-value"><a href="tel:02088825222">020 8882 5222</a></div>
+      </div>
+      <div class="quick-card">
+        <div class="quick-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+        <div class="quick-card-label">Email Us</div>
+        <div class="quick-card-value"><a href="mailto:info@medstar-uk.com">info@medstar-uk.com</a></div>
+      </div>
+      <div class="quick-card">
+        <div class="quick-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div class="quick-card-label">Visit Us</div>
+        <div class="quick-card-value" style="font-size:.95rem">200 Green Lanes, London N13 5UE</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT SECTION -->
+<section class="section-pad" style="background:var(--light)">
+  <div class="container">
+    <div class="contact-grid">
+      <!-- Left: Info -->
+      <div class="reveal-left">
+        <span class="section-label">We'd Love to Hear From You</span>
+        <h2 class="contact-info-head">Looking for Advice?</h2>
+        <p class="contact-sub">Whether you're looking for care for a loved one, want to learn about our services, or have a general question — we're here to help. Your request will be answered within 24 hours.</p>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div class="contact-detail-text">
+            <strong>Address</strong>
+            <span>200 Green Lanes, Palmers Green,<br>London N13 5UE</span>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.59 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.82a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+          <div class="contact-detail-text">
+            <strong>Phone</strong>
+            <span><a href="tel:02088825222" style="color:inherit">020 8882 5222</a></span>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+          <div class="contact-detail-text">
+            <strong>Email</strong>
+            <span><a href="mailto:info@medstar-uk.com" style="color:inherit">info@medstar-uk.com</a></span>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <div class="contact-detail-text">
+            <strong>Office Hours</strong>
+            <span>Monday – Friday: 9:00am – 5:30pm<br>24-hour on-call for existing service users</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="reveal-right">
+        <form class="contact-form" id="contactForm" novalidate aria-label="Contact enquiry form">
+          <div class="form-group" id="fg-name">
+            <input type="text" id="name" name="name" placeholder=" " autocomplete="name" required aria-required="true">
+            <label for="name">Your Name</label>
+            <svg class="form-valid" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div class="form-group" id="fg-email">
+            <input type="email" id="email" name="email" placeholder=" " autocomplete="email" required aria-required="true">
+            <label for="email">Email Address</label>
+            <svg class="form-valid" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div class="form-group" id="fg-phone">
+            <input type="tel" id="phone" name="phone" placeholder=" " autocomplete="tel">
+            <label for="phone">Phone Number (optional)</label>
+          </div>
+          <div class="form-group" id="fg-service">
+            <select id="service" name="service" required aria-required="true">
+              <option value="" disabled selected></option>
+              <option value="supported-living">Supported Living</option>
+              <option value="residential">Residential Services</option>
+              <option value="outreach">Outreach &amp; Day Services</option>
+              <option value="respite">Respite Care</option>
+              <option value="general">General Enquiry</option>
+            </select>
+            <label for="service">Service Interested In</label>
+          </div>
+          <div class="form-group" id="fg-message">
+            <textarea id="message" name="message" placeholder=" " rows="4" required aria-required="true"></textarea>
+            <label for="message">Your Message</label>
+            <svg class="form-valid" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <button type="submit" class="btn-submit" id="submitBtn">
+            <span class="btn-text">Send Enquiry</span>
+            <div class="spinner" role="status" aria-label="Sending..."></div>
+          </button>
+        </form>
+        <div class="map-placeholder" role="img" aria-label="Map showing Medstar location">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Map: 200 Green Lanes, Palmers Green, London N13 5UE
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq section-pad">
+  <div class="container">
+    <div class="reveal" style="margin-bottom:0">
+      <span class="section-label">Common Questions</span>
+      <h2 style="font-size:clamp(1.8rem,3.5vw,2.6rem);font-weight:700;margin-bottom:0;color:var(--text)">Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item reveal" style="transition-delay:.05s">
+        <button class="faq-q" aria-expanded="false">How do I refer someone to Medstar's services?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="faq-a"><div class="faq-a-inner">Referrals can come from local authorities, social workers, NHS teams, or directly from families. Simply get in touch using the form above or by calling us, and our team will guide you through the next steps. We will need details of the individual's care needs and any existing care assessments.</div></div>
+      </div>
+      <div class="faq-item reveal" style="transition-delay:.1s">
+        <button class="faq-q" aria-expanded="false">How quickly can you set up a service?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="faq-a"><div class="faq-a-inner">The timeline depends on the complexity of the individual's needs and any local authority funding arrangements. For urgent or emergency placements we can often respond rapidly. Planned services are typically set up within a few weeks of a completed assessment.</div></div>
+      </div>
+      <div class="faq-item reveal" style="transition-delay:.15s">
+        <button class="faq-q" aria-expanded="false">Do you cover areas outside of London?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="faq-a"><div class="faq-a-inner">Our primary service area is London and the South East. Please contact us to discuss whether we can accommodate a placement outside of these areas — we are always happy to explore options on a case-by-case basis.</div></div>
+      </div>
+      <div class="faq-item reveal" style="transition-delay:.2s">
+        <button class="faq-q" aria-expanded="false">Are your services CQC registered?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="faq-a"><div class="faq-a-inner">Yes. Medstar's residential services are registered with the Care Quality Commission (CQC). We are committed to maintaining the highest standards of care and welcome scrutiny from regulators, commissioners, and the families of those we support.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" aria-label="Site footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <img src="logo.png" alt="Medstar" class="footer-logo-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+          <span style="display:none;align-items:center;gap:8px"><span class="footer-logo-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span><span class="footer-logo-text">Medstar</span></span>
+        </div>
+        <p class="footer-tagline">The place we call home is the place that feels most comfortable and secure. A sense of home can become especially important if we are vulnerable. Our supported living and residential care services help ease the challenges of disabilities while encouraging service users to enjoy the comforts of home.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="join.html">Join Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Our Services</h4>
+        <ul class="footer-links">
+          <li><a href="supported-living.html">Supported Living</a></li>
+          <li><a href="residential-services.html">Residential Services</a></li>
+          <li><a href="outreach-day-services.html">Outreach &amp; Day Services</a></li>
+          <li><a href="respite-care.html">Respite Care</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Info</h4>
+        <div class="footer-contact-item"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>200 Green Lanes, Palmers Green, London N13 5UE</span></div>
+        <div class="footer-contact-item"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.59 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.82a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span><a href="tel:02088825222" style="color:inherit">020 8882 5222</a></span></div>
+        <div class="footer-contact-item"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><span><a href="mailto:info@medstar-uk.com" style="color:inherit">info@medstar-uk.com</a></span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 Medstar UK. All Rights Reserved.</p>
+      
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="Back to top"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg></button>
+
+<script>
+(function(){
+  const backTop=document.getElementById('backTop');
+  const hamburger=document.getElementById('hamburger');
+  const mobileMenu=document.getElementById('mobileMenu');
+  window.addEventListener('scroll',()=>{backTop.classList.toggle('visible',window.scrollY>400)},{passive:true});
+  backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+  hamburger.addEventListener('click',()=>{const open=mobileMenu.classList.toggle('open');hamburger.classList.toggle('open',open);hamburger.setAttribute('aria-expanded',open);mobileMenu.setAttribute('aria-hidden',!open);document.body.style.overflow=open?'hidden':''});
+  function closeMobileMenu(){mobileMenu.classList.remove('open');hamburger.classList.remove('open');hamburger.setAttribute('aria-expanded','false');mobileMenu.setAttribute('aria-hidden','true');document.body.style.overflow='';}
+  document.querySelectorAll('.mobile-menu a,.mobile-sub-link').forEach(l=>l.addEventListener('click',(e)=>{const href=l.getAttribute('href');closeMobileMenu();if(href&&href.startsWith('#')){e.preventDefault();const t=document.getElementById(href.slice(1));if(t)setTimeout(()=>t.scrollIntoView({behavior:'smooth'}),50);}}));
+  const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(el=>observer.observe(el));
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const expanded=btn.getAttribute('aria-expanded')==='true';
+      document.querySelectorAll('.faq-q').forEach(b=>{b.setAttribute('aria-expanded','false');b.nextElementSibling.style.maxHeight='0';});
+      if(!expanded){btn.setAttribute('aria-expanded','true');btn.nextElementSibling.style.maxHeight=btn.nextElementSibling.scrollHeight+'px';}
+    });
+  });
+
+  // Contact form
+  const form=document.getElementById('contactForm');
+  const submitBtn=document.getElementById('submitBtn');
+  const serviceSelect=document.getElementById('service');
+  serviceSelect.addEventListener('change',function(){this.classList.toggle('has-value',this.value!=='');document.getElementById('fg-service').classList.toggle('valid',this.value!=='');});
+  function validateField(input){const fg=input.closest('.form-group');if(!fg)return true;const valid=input.checkValidity()&&input.value.trim()!=='';fg.classList.toggle('valid',valid);fg.classList.toggle('invalid',!valid&&input.value!=='');return valid;}
+  ['name','email','message'].forEach(id=>{const el=document.getElementById(id);el.addEventListener('blur',()=>validateField(el));el.addEventListener('input',()=>{if(el.closest('.form-group').classList.contains('invalid'))validateField(el);});});
+  form.addEventListener('submit',async(e)=>{
+    e.preventDefault();let valid=true;
+    ['name','email','message'].forEach(id=>{if(!validateField(document.getElementById(id)))valid=false;});
+    if(!serviceSelect.value){document.getElementById('fg-service').classList.add('invalid');valid=false;}
+    if(!valid){const fi=form.querySelector('.invalid input,.invalid select,.invalid textarea');if(fi)fi.focus();return;}
+    submitBtn.classList.add('loading');submitBtn.disabled=true;
+    await new Promise(r=>setTimeout(r,2000));
+    submitBtn.classList.remove('loading');submitBtn.disabled=false;
+    submitBtn.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Message Sent!';
+    submitBtn.style.background='#27ae60';form.reset();serviceSelect.classList.remove('has-value');
+    document.querySelectorAll('.form-group').forEach(fg=>fg.classList.remove('valid','invalid'));
+    setTimeout(()=>{submitBtn.innerHTML='<span class="btn-text">Send Enquiry</span><div class="spinner"></div>';submitBtn.style.background='';},4000);
+  });
+})();
+</script>
+</body>
+</html>

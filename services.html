@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Services — Medstar UK</title>
+<meta name="description" content="Explore Medstar's range of care and support services including Supported Living, Residential Services, Outreach & Day Services, and Respite Care across London.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#34B8DD;--primary-light:#5CC9E8;--secondary:#0A7A9F;--dark:#0A1E2E;--light:#F5FBFE;--cream:#EBF7FD;--text:#0D1F2D;--text-light:#4A6A7D;--white:#FFFFFF;--radius-card:16px;--radius-panel:24px;--radius-pill:999px;--shadow-soft:0 4px 6px rgba(0,0,0,0.04),0 20px 40px rgba(0,0,0,0.06);--shadow-hover:0 8px 16px rgba(0,0,0,0.08),0 32px 64px rgba(0,0,0,0.10);--transition:0.3s cubic-bezier(0.4,0,0.2,1);--max-w:1280px;--nav-h:80px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px;overflow-x:hidden;-webkit-text-size-adjust:100%}
+body{font-family:'DM Sans',sans-serif;background:var(--light);color:var(--text);line-height:1.6;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Playfair Display',serif;line-height:1.2;color:var(--text)}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;font-family:'DM Sans',sans-serif;border:none;background:none}
+img,svg{max-width:100%;height:auto}
+.container{max-width:var(--max-w);margin:0 auto;padding:0 24px}
+.section-pad{padding:clamp(72px,9vw,120px) 0}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;height:var(--nav-h);display:flex;align-items:center;background:rgba(245,251,254,0.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(52,184,221,0.15);box-shadow:0 2px 20px rgba(0,0,0,0.06)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;width:100%;max-width:var(--max-w);margin:0 auto;padding:0 24px}
+.nav-logo{display:flex;align-items:center;gap:10px}
+.nav-logo-img{height:56px;width:auto;object-fit:contain}
+.nav-logo-fallback{display:none;align-items:center;gap:10px}
+.nav-logo-text{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;color:var(--secondary);letter-spacing:-.01em}
+.nav-logo-icon{width:30px;height:30px;background:var(--secondary);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.nav-links{display:flex;align-items:center;gap:4px;list-style:none}
+.nav-link{padding:8px 14px;border-radius:var(--radius-pill);font-size:.9rem;font-weight:500;color:var(--text);transition:color var(--transition),background var(--transition);position:relative}
+.nav-link::after{content:'';position:absolute;bottom:4px;left:50%;right:50%;height:2px;background:var(--primary);border-radius:2px;transition:left .3s,right .3s}
+.nav-link:hover::after,.nav-link.active::after{left:14px;right:14px}
+.nav-link:hover,.nav-link.active{color:var(--secondary)}
+.nav-has-dropdown{position:relative}.nav-has-dropdown::after{content:'';position:absolute;top:100%;left:-10px;right:-10px;height:14px}
+.nav-dropdown-trigger{display:flex;align-items:center;gap:5px}
+.dropdown-chevron{transition:transform .25s ease;flex-shrink:0}
+.nav-has-dropdown:hover .dropdown-chevron{transform:rotate(180deg)}
+.nav-dropdown{position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%) translateY(-8px);background:#fff;border-radius:16px;padding:8px;min-width:240px;box-shadow:0 8px 40px rgba(0,0,0,0.14),0 2px 8px rgba(0,0,0,0.06);opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s ease;z-index:200;border:1px solid rgba(52,184,221,0.14)}
+.nav-has-dropdown:hover .nav-dropdown{opacity:1;pointer-events:all;transform:translateX(-50%) translateY(0)}
+.nav-dropdown-inner a{display:flex;align-items:center;gap:10px;padding:11px 14px;border-radius:10px;font-family:'DM Sans',sans-serif;font-size:.88rem;font-weight:500;color:#0D1F2D;transition:background .18s,color .18s,padding-left .2s;white-space:nowrap}
+.nav-dropdown-inner a:hover{background:rgba(52,184,221,0.1);color:#0A7A9F;padding-left:18px}
+.nav-dropdown-inner a svg{flex-shrink:0;color:#34B8DD}
+.nav-dropdown-divider{height:1px;background:rgba(52,184,221,0.12);margin:5px 6px}
+.nav-actions{display:flex;align-items:center;gap:12px}
+.btn-call{display:flex;align-items:center;gap:8px;background:var(--secondary);color:#fff;padding:10px 20px;border-radius:var(--radius-pill);font-size:.88rem;font-weight:600;transition:transform var(--transition),box-shadow var(--transition);white-space:nowrap}
+.btn-call:hover{transform:scale(1.04);box-shadow:0 6px 20px rgba(10,122,159,.45)}
+.hamburger{display:none;flex-direction:column;gap:5px;width:28px;cursor:pointer;padding:4px}
+.hamburger span{display:block;height:2px;background:var(--text);border-radius:2px;transition:transform var(--transition),opacity var(--transition)}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{position:fixed;inset:0;background:var(--dark);z-index:99;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;opacity:0;pointer-events:none;transition:opacity .3s ease}
+.mobile-menu.open{opacity:1;pointer-events:all}
+.mobile-menu a{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,5vw,2.8rem);color:#fff;font-weight:600;opacity:0;transform:translateY(20px);transition:color var(--transition)}
+.mobile-menu.open a{animation:mobileNavIn .4s ease forwards}
+.mobile-menu.open a:nth-child(1){animation-delay:.05s}
+.mobile-menu.open a:nth-child(2){animation-delay:.12s}
+.mobile-menu.open a:nth-child(3){animation-delay:.19s}
+.mobile-menu.open a:nth-child(4){animation-delay:.26s}
+.mobile-menu.open a:nth-child(5){animation-delay:.33s}
+@keyframes mobileNavIn{to{opacity:1;transform:translateY(0)}}
+.mobile-menu a:hover{color:var(--primary)}
+.mobile-sub-group{display:flex;flex-direction:column;align-items:center;gap:8px;width:100%}
+.mobile-sub-label{font-family:'DM Sans',sans-serif;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.3);font-weight:600}
+.mobile-sub-link{font-family:'DM Sans',sans-serif;font-size:clamp(.95rem,2.8vw,1.2rem);color:rgba(255,255,255,.6)!important;font-weight:400;opacity:0;transform:translateY(16px);transition:color var(--transition)}
+.mobile-menu.open .mobile-sub-link{animation:mobileNavIn .4s ease forwards}
+.mobile-menu.open .mobile-sub-link:nth-child(2){animation-delay:.26s}
+.mobile-menu.open .mobile-sub-link:nth-child(3){animation-delay:.31s}
+.mobile-menu.open .mobile-sub-link:nth-child(4){animation-delay:.36s}
+.mobile-menu.open .mobile-sub-link:nth-child(5){animation-delay:.41s}
+.mobile-sub-link:hover{color:#34B8DD!important}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:var(--radius-pill);font-weight:600;font-size:.95rem;position:relative;overflow:hidden;transition:transform var(--transition),box-shadow var(--transition);cursor:pointer}
+.btn:hover{transform:scale(1.03);box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.btn-primary{background:var(--secondary);color:#fff}
+.btn-white{background:#fff;color:var(--secondary)}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-left{opacity:0;transform:translateX(-40px);transition:opacity .8s ease,transform .8s ease}
+.reveal-left.visible{opacity:1;transform:translateX(0)}
+.reveal-right{opacity:0;transform:translateX(40px);transition:opacity .8s ease,transform .8s ease}
+.reveal-right.visible{opacity:1;transform:translateX(0)}
+
+/* SECTION LABELS */
+.section-label{display:inline-block;font-size:.75rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--secondary);margin-bottom:12px;padding:4px 14px;background:rgba(52,184,221,.1);border-radius:var(--radius-pill)}
+.section-heading{font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:700;margin-bottom:16px;color:var(--text);max-width:680px}
+.section-sub{font-size:1.05rem;color:var(--text-light);max-width:600px;line-height:1.75;margin-bottom:48px}
+
+/* PAGE HERO */
+.page-hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#062233 0%,#0A7A9F 45%,#34B8DD 100%);padding:calc(var(--nav-h) + 72px) 0 80px;text-align:center}
+.page-hero::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+.page-hero-label{display:inline-block;font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:16px;padding:4px 14px;background:rgba(255,255,255,.12);border-radius:999px}
+.page-hero h1{font-size:clamp(2.4rem,5vw,3.8rem);font-weight:700;color:#fff;margin-bottom:20px;line-height:1.1}
+.page-hero p{font-size:1.1rem;color:rgba(255,255,255,.8);max-width:580px;margin:0 auto 36px;line-height:1.75}
+.page-hero-actions{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap}
+.btn-hero-primary{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--secondary);padding:14px 32px;border-radius:999px;font-weight:700;font-size:.95rem;transition:transform .3s,box-shadow .3s}
+.btn-hero-primary:hover{transform:scale(1.04);box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.btn-hero-outline{display:inline-flex;align-items:center;gap:8px;border:2px solid rgba(255,255,255,.5);color:#fff;padding:12px 28px;border-radius:999px;font-weight:600;font-size:.95rem;transition:border-color .3s,background .3s}
+.btn-hero-outline:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+
+/* SERVICES GRID */
+.services-section{background:var(--light)}
+.services-intro{max-width:660px;margin-bottom:60px}
+.services-big-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:32px}
+.service-big-card{background:var(--white);border-radius:var(--radius-panel);padding:40px;box-shadow:var(--shadow-soft);border:1px solid rgba(52,184,221,0.1);transition:transform var(--transition),box-shadow var(--transition);position:relative;overflow:hidden}
+.service-big-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--primary),var(--secondary))}
+.service-big-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.service-big-icon{width:56px;height:56px;background:rgba(52,184,221,0.1);border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;color:var(--secondary)}
+.service-big-title{font-size:1.4rem;font-weight:700;color:var(--text);margin-bottom:12px}
+.service-big-desc{color:var(--text-light);line-height:1.75;margin-bottom:24px}
+.service-big-features{list-style:none;display:flex;flex-direction:column;gap:8px;margin-bottom:28px}
+.service-big-features li{display:flex;align-items:flex-start;gap:10px;font-size:.9rem;color:var(--text-light)}
+.service-big-features li::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--primary);margin-top:7px;flex-shrink:0}
+.service-big-link{display:inline-flex;align-items:center;gap:6px;font-weight:600;color:var(--secondary);font-size:.9rem;transition:gap .2s}
+.service-big-link:hover{gap:10px}
+
+/* WHY SECTION */
+.why{background:var(--cream)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:0}
+.why-card{background:var(--white);border-radius:var(--radius-card);padding:32px 28px;box-shadow:var(--shadow-soft);transition:transform var(--transition),box-shadow var(--transition)}
+.why-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.why-icon{width:48px;height:48px;background:rgba(52,184,221,0.1);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;color:var(--secondary)}
+.why-title{font-size:1.05rem;font-weight:700;margin-bottom:8px;color:var(--text)}
+.why-desc{font-size:.9rem;color:var(--text-light);line-height:1.65}
+
+/* CTA */
+.page-cta{background:linear-gradient(135deg,#062233 0%,#0A7A9F 60%,#34B8DD 100%);padding:96px 24px;text-align:center;position:relative;overflow:hidden}
+.page-cta::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+.page-cta-inner{position:relative;z-index:1;max-width:640px;margin:0 auto}
+.page-cta h2{font-size:clamp(1.9rem,3.5vw,2.8rem);color:#fff;margin-bottom:16px}
+.page-cta p{color:rgba(255,255,255,.8);font-size:1.05rem;line-height:1.75;margin-bottom:36px}
+
+/* FOOTER */
+.footer{background:var(--dark);color:rgba(255,255,255,.7);padding:72px 0 0}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:48px;margin-bottom:56px}
+.footer-logo{display:flex;align-items:center;gap:10px;margin-bottom:20px}
+.footer-logo-img{height:50px;width:auto;object-fit:contain;filter:brightness(0) invert(1)}
+.footer-logo-icon{width:28px;height:28px;background:var(--primary);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.footer-logo-text{font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:700;color:#fff}
+.footer-tagline{font-size:.88rem;line-height:1.75;color:rgba(255,255,255,.5);max-width:300px}
+.footer-grid>div>h4{font-family:'DM Sans',sans-serif;font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-bottom:18px}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:10px}
+.footer-links a{font-size:.9rem;color:rgba(255,255,255,.6);transition:color var(--transition),padding-left .2s}
+.footer-links a:hover{color:#fff;padding-left:4px}
+.footer-contact-item{display:flex;align-items:flex-start;gap:10px;margin-bottom:14px;font-size:.88rem;color:rgba(255,255,255,.6)}
+.footer-contact-item svg{flex-shrink:0;margin-top:2px;color:var(--primary)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding:24px 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.footer-copy{font-size:.82rem;color:rgba(255,255,255,.35)}
+.footer-legal{display:flex;gap:20px}
+.footer-legal a{font-size:.82rem;color:rgba(255,255,255,.35);transition:color .3s}
+.footer-legal a:hover{color:rgba(255,255,255,.7)}
+
+/* BACK TO TOP */
+.back-top{position:fixed;bottom:28px;right:28px;width:44px;height:44px;border-radius:50%;background:var(--primary);color:#fff;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:90;box-shadow:0 4px 16px rgba(52,184,221,.4)}
+.back-top.visible{opacity:1;pointer-events:all}
+.back-top:hover{transform:translateY(-3px)}
+
+/* RESPONSIVE */
+@media(max-width:1024px){.services-big-grid{grid-template-columns:1fr 1fr}.why-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr 1fr;gap:32px}}
+@media(max-width:768px){.nav-links,.nav-actions .btn-call{display:none}.hamburger{display:flex}.services-big-grid{grid-template-columns:1fr}.why-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.footer-grid{grid-template-columns:1fr}.page-hero-actions{flex-direction:column;align-items:stretch}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Medstar home">
+        <img src="logo.png" alt="Medstar" class="nav-logo-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <span class="nav-logo-fallback" aria-hidden="true">
+          <span class="nav-logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span>
+          <span class="nav-logo-text">Medstar</span>
+        </span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-has-dropdown">
+          <a href="services.html" class="nav-link nav-dropdown-trigger active" aria-haspopup="true" aria-expanded="false">
+            Services
+            <svg class="dropdown-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <div class="nav-dropdown" role="menu">
+            <div class="nav-dropdown-inner">
+              <a href="supported-living.html" role="menuitem"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Supported Living</a>
+              <a href="residential-services.html" role="menuitem"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>Residential Services</a>
+              <div class="nav-dropdown-divider"></div>
+              <a href="outreach-day-services.html" role="menuitem"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Outreach &amp; Day Services</a>
+              <a href="respite-care.html" role="menuitem"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>Respite Care</a>
+            </div>
+          </div>
+        </li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li><a href="join.html" class="nav-link">Join Us</a></li>
+        <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="tel:02088825222" class="btn-call"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.59 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.82a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>020 8882 5222</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
+    <a href="index.html" class="mobile-link">Home</a>
+    <a href="services.html" class="mobile-link">Services</a>
+    <div class="mobile-sub-group">
+      <span class="mobile-sub-label">Our Services</span>
+      <a href="supported-living.html" class="mobile-sub-link">Supported Living</a>
+      <a href="residential-services.html" class="mobile-sub-link">Residential Services</a>
+      <a href="outreach-day-services.html" class="mobile-sub-link">Outreach &amp; Day Services</a>
+      <a href="respite-care.html" class="mobile-sub-link">Respite Care</a>
+    </div>
+    <a href="about.html" class="mobile-link">About Us</a>
+    <a href="join.html" class="mobile-link">Join Us</a>
+    <a href="contact.html" class="mobile-link">Contact Us</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="page-hero">
+  <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1600&q=75" alt="" aria-hidden="true" loading="eager" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.13;mix-blend-mode:overlay;pointer-events:none;z-index:0;display:block;">
+  <div class="container">
+    <span class="page-hero-label">What We Offer</span>
+    <h1>Our Care Services</h1>
+    <p>Bespoke, person-centred care and support services for vulnerable adults across London and the South East. Every service is built around the individual — not the other way around.</p>
+    <div class="page-hero-actions">
+      <a href="contact.html" class="btn-hero-primary">Make an Enquiry <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      <a href="tel:02088825222" class="btn-hero-outline"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.59 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.82a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>020 8882 5222</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services-section section-pad">
+  <div class="container">
+    <div class="reveal services-intro">
+      <span class="section-label">Our Services</span>
+      <h2 class="section-heading">Tailored support for every individual</h2>
+      <p class="section-sub">Founded in 1990, Medstar has delivered specialist care across London and the South East. Each of our four core services is designed to meet specific needs while always putting the service user first.</p>
+    </div>
+    <div class="services-big-grid">
+
+      <!-- Supported Living -->
+      <article class="service-big-card reveal" style="transition-delay:.05s">
+        <div class="service-big-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        <h3 class="service-big-title">Supported Living</h3>
+        <p class="service-big-desc">Tailored support for individuals who need help with daily living in their own homes or shared accommodation, promoting independence while ensuring safety and comfort.</p>
+        <ul class="service-big-features">
+          <li>Personal care and daily living support</li>
+          <li>Flexible hours — from a few hours to 24/7</li>
+          <li>Dedicated key worker for consistency</li>
+          <li>Community access and life skills support</li>
+        </ul>
+        <a href="supported-living.html" class="service-big-link">Explore Supported Living <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </article>
+
+      <!-- Residential Services -->
+      <article class="service-big-card reveal" style="transition-delay:.12s">
+        <div class="service-big-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+        <h3 class="service-big-title">Residential Services</h3>
+        <p class="service-big-desc">Comfortable, homely accommodation where service users receive round-the-clock support in a nurturing environment they can be proud to call home.</p>
+        <ul class="service-big-features">
+          <li>CQC-registered residential homes</li>
+          <li>24-hour staffing and on-call support</li>
+          <li>Homely, well-maintained environment</li>
+          <li>Social activities and community engagement</li>
+        </ul>
+        <a href="residential-services.html" class="service-big-link">Explore Residential Services <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </article>
+
+      <!-- Outreach & Day Services -->
+      <article class="service-big-card reveal" style="transition-delay:.19s">
+        <div class="service-big-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3 class="service-big-title">Outreach &amp; Day Services</h3>
+        <p class="service-big-desc">Support to engage with the community, enjoy a range of activities, and develop skills — giving service users real choices and enriching daily experiences.</p>
+        <ul class="service-big-features">
+          <li>Arts, crafts, cooking and music activities</li>
+          <li>Sports, swimming and cinema trips</li>
+          <li>Volunteering and community involvement</li>
+          <li>Skills development and social interaction</li>
+        </ul>
+        <a href="outreach-day-services.html" class="service-big-link">Explore Outreach &amp; Day Services <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </article>
+
+      <!-- Respite Care -->
+      <article class="service-big-card reveal" style="transition-delay:.26s">
+        <div class="service-big-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+        <h3 class="service-big-title">Respite Care</h3>
+        <p class="service-big-desc">Short-term, planned or emergency care providing a welcome break for family carers and a refreshing change of environment for service users.</p>
+        <ul class="service-big-features">
+          <li>Planned and emergency respite options</li>
+          <li>In-home and residential respite available</li>
+          <li>Continuity of care with trained staff</li>
+          <li>Support for families and primary carers</li>
+        </ul>
+        <a href="respite-care.html" class="service-big-link">Explore Respite Care <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHY MEDSTAR -->
+<section class="why section-pad">
+  <div class="container">
+    <div class="reveal" style="text-align:center;margin-bottom:56px">
+      <span class="section-label">Why Medstar</span>
+      <h2 class="section-heading" style="max-width:100%;text-align:center;margin:12px auto">Why families trust Medstar</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal" style="transition-delay:.05s"><div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div><h3 class="why-title">Person-Centred Approach</h3><p class="why-desc">Every care plan is unique to the individual — designed around their specific goals, preferences, and needs.</p></div>
+      <div class="why-card reveal" style="transition-delay:.12s"><div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div><h3 class="why-title">Experienced Team</h3><p class="why-desc">Most managers are promoted from within our own support workers — deep knowledge at every level.</p></div>
+      <div class="why-card reveal" style="transition-delay:.19s"><div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3 class="why-title">No Agency Staff</h3><p class="why-desc">We invest in permanent, dedicated team members — no agency staff means consistent, reliable support.</p></div>
+      <div class="why-card reveal" style="transition-delay:.26s"><div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div><h3 class="why-title">Lowest Staff Turnover</h3><p class="why-desc">One of the lowest turnover rates in the care sector — our staff stay because they love what they do.</p></div>
+      <div class="why-card reveal" style="transition-delay:.33s"><div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div><h3 class="why-title">Flexible Working</h3><p class="why-desc">Supporting our staff so they can support you — flexibility in how and when we provide care.</p></div>
+      <div class="why-card reveal" style="transition-delay:.4s"><div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div><h3 class="why-title">Community Integration</h3><p class="why-desc">Services rooted in local community values — we build genuine connections that enrich lives.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="page-cta">
+  <div class="page-cta-inner reveal">
+    <h2>Ready to find the right care?</h2>
+    <p>Our friendly team is here to guide you to the right service for your loved one. We respond to all enquiries within 24 hours.</p>
+    <a href="contact.html" class="btn-hero-primary">Get in Touch <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" aria-label="Site footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <img src="logo.png" alt="Medstar" class="footer-logo-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+          <span style="display:none;align-items:center;gap:8px"><span class="footer-logo-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span><span class="footer-logo-text">Medstar</span></span>
+        </div>
+        <p class="footer-tagline">The place we call home is the place that feels most comfortable and secure. A sense of home can become especially important if we are vulnerable. Our supported living and residential care services help ease the challenges of disabilities while encouraging service users to enjoy the comforts of home.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="join.html">Join Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Our Services</h4>
+        <ul class="footer-links">
+          <li><a href="supported-living.html">Supported Living</a></li>
+          <li><a href="residential-services.html">Residential Services</a></li>
+          <li><a href="outreach-day-services.html">Outreach &amp; Day Services</a></li>
+          <li><a href="respite-care.html">Respite Care</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Info</h4>
+        <div class="footer-contact-item"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>200 Green Lanes, Palmers Green, London N13 5UE</span></div>
+        <div class="footer-contact-item"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.59 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.82a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span><a href="tel:02088825222" style="color:inherit">020 8882 5222</a></span></div>
+        <div class="footer-contact-item"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><span><a href="mailto:info@medstar-uk.com" style="color:inherit">info@medstar-uk.com</a></span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 Medstar UK. All Rights Reserved.</p>
+      
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="Back to top"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg></button>
+
+<script>
+(function(){
+  const backTop=document.getElementById('backTop');
+  const hamburger=document.getElementById('hamburger');
+  const mobileMenu=document.getElementById('mobileMenu');
+  window.addEventListener('scroll',()=>{backTop.classList.toggle('visible',window.scrollY>400)},{passive:true});
+  backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+  hamburger.addEventListener('click',()=>{const open=mobileMenu.classList.toggle('open');hamburger.classList.toggle('open',open);hamburger.setAttribute('aria-expanded',open);mobileMenu.setAttribute('aria-hidden',!open);document.body.style.overflow=open?'hidden':''});
+  function closeMobileMenu(){mobileMenu.classList.remove('open');hamburger.classList.remove('open');hamburger.setAttribute('aria-expanded','false');mobileMenu.setAttribute('aria-hidden','true');document.body.style.overflow='';}
+  document.querySelectorAll('.mobile-menu a,.mobile-sub-link').forEach(l=>l.addEventListener('click',(e)=>{const href=l.getAttribute('href');closeMobileMenu();if(href&&href.startsWith('#')){e.preventDefault();const t=document.getElementById(href.slice(1));if(t)setTimeout(()=>t.scrollIntoView({behavior:'smooth'}),50);}}));
+  const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(el=>observer.observe(el));
+})();
+</script>
+</body>
+</html>
